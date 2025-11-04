@@ -1,0 +1,8 @@
+Video URL:
+https://whjsgsh36.github.io/player/?list=https://raw.githubusercontent.com/whjsgsh36/f1db949c88df9552/refs/heads/master/github_master.m3u8
+
+Embed Code:
+<iframe src="https://whjsgsh36.github.io/player/?list=https://raw.githubusercontent.com/whjsgsh36/f1db949c88df9552/refs/heads/master/github_master.m3u8" width="800" height="450" frameborder="0" allowfullscreen></iframe>
+
+Thumbnail URL:
+https://i.ibb.co/Zz8GSCYp/Toonworld4all-Haddi-Mera-Buddy-Season-01-Episode-13-01-Grim-in-love-576p-x264-Voot-Kids-WEB-DL-Multi.jpg
